@@ -1,0 +1,153 @@
+{
+  "happy": {
+    "songs": [
+      "https://open.spotify.com/track/4iV5W9uYEdYUVa79Axb7Rh",
+      "https://open.spotify.com/track/1mea3bSkSGXuIRvnydlB5b",
+      "https://open.spotify.com/track/3AJwUDP919kvQ9QcozQPxg",
+      "https://open.spotify.com/track/5HCyWlXZPP0y6Gqq8TgA20",
+      "https://open.spotify.com/track/0VjIjW4GlUZAMYd2vXMi3b",
+      "https://open.spotify.com/track/2Fxmhks0bxGSBdJ92vM42m",
+      "https://open.spotify.com/track/6f3Slt0GbA2bPZlz0aIFXN",
+      "https://open.spotify.com/track/2takcwOaAZWiXQijPHIx7B",
+      "https://open.spotify.com/track/7MXVkk9YMctZqd1Srtv4MB",
+      "https://open.spotify.com/track/1YGa5jN7Iu9yJSX0x4s4O8"
+    ],
+    "videos": [
+      { "title": "Until I Found You", "url": "https://www.youtube.com/watch?v=GxldQ9eX2wo" },
+      { "title": "Golden Hour", "url": "https://www.youtube.com/watch?v=PEM0Vs8jf1w" },
+      { "title": "Snap", "url": "https://www.youtube.com/watch?v=LO0sZOK2KJ4" },
+      { "title": "Perfect", "url": "https://www.youtube.com/watch?v=2Vv-BfVoq4g" },
+      { "title": "Cupid", "url": "https://www.youtube.com/watch?v=Qc7_zRjH808" },
+      { "title": "I'm Yours", "url": "https://www.youtube.com/watch?v=EkHTsc9PU2A" },
+      { "title": "In The Name of Love", "url": "https://www.youtube.com/watch?v=Pt2_F-1esPk" },
+      { "title": "Kesariya", "url": "https://www.youtube.com/watch?v=BddP6PYo2gs" },
+      { "title": "Shut Up and Dance", "url": "https://www.youtube.com/watch?v=6JCLY0Rlx6Q" },
+      { "title": "On Top of the World", "url": "https://www.youtube.com/watch?v=w5tWYmIOWGk" }
+    ],
+    "quotes": [
+      "Happiness is contagious.",
+      "Smile, it's free therapy."
+    ]
+  },
+
+  "sad": {
+    "songs": [
+      "https://open.spotify.com/track/7qEHsqek33rTcFNT9PFqLf",
+      "https://open.spotify.com/track/3ee8Jmje8o58CHK66QrVC2",
+      "https://open.spotify.com/track/0u2P5u6lvoDfwTYjAADbn4",
+      "https://open.spotify.com/track/4RVwu0g32PAqgUiJoXsdF8",
+      "https://open.spotify.com/track/1HNkqx9Ahdgi1Ixy2xkKkL",
+      "https://open.spotify.com/track/6I9VzXrHxO9rA9A5euc8Ak",
+      "https://open.spotify.com/track/3B54sVLJ402zGa6Xm4YGNe",
+      "https://open.spotify.com/track/5QO79kh1waicV47BqGRL3g",
+      "https://open.spotify.com/track/0tgVpDi06FyKpA1z0VMD4v",
+      "https://open.spotify.com/track/1rqqCSm0Qe4I9rUvWncaom"
+    ],
+    "videos": [
+      { "title": "Another Love", "url": "https://www.youtube.com/watch?v=MwpMEbgC7DA" },
+      { "title": "Arcade", "url": "https://www.youtube.com/watch?v=51u5fnyrGj4" },
+      { "title": "In The Stars", "url": "https://www.youtube.com/watch?v=2Vv-BfVoq4g" },
+      { "title": "Moral of the Story", "url": "https://www.youtube.com/watch?v=WQq98YPV8yk" },
+      { "title": "Dancing With Your Ghost", "url": "https://www.youtube.com/watch?v=Qzc_aX8c8g4" },
+      { "title": "Gasoline", "url": "https://www.youtube.com/watch?v=zRHNi3QfFlE" },
+      { "title": "Diet Mountain Dew", "url": "https://www.youtube.com/watch?v=sEetXo3R-aM" },
+      { "title": "A Thousand Years", "url": "https://www.youtube.com/watch?v=rtOvBOTyX00" },
+      { "title": "Dandelions", "url": "https://www.youtube.com/watch?v=W8a4sUabCUo" },
+      { "title": "Let Me Down Slowly", "url": "https://www.youtube.com/watch?v=50VNCymT-Cs" }
+    ],
+    "quotes": [
+      "It's okay to not be okay.",
+      "This too shall pass."
+    ]
+  },
+
+  "relaxing": {
+    "songs": [
+      "https://open.spotify.com/track/1zB4vmk8tFRmM9UULNzbLB",
+      "https://open.spotify.com/track/4k6Uh1HXdhtusDW5y8Gbvy",
+      "https://open.spotify.com/track/5CtI0qwDJkDQGwXD1H1cLb",
+      "https://open.spotify.com/track/6habFhsOp2NvshLv26DqMb",
+      "https://open.spotify.com/track/3AJwUDP919kvQ9QcozQPxg",
+      "https://open.spotify.com/track/2Fxmhks0bxGSBdJ92vM42m",
+      "https://open.spotify.com/track/7MXVkk9YMctZqd1Srtv4MB",
+      "https://open.spotify.com/track/2takcwOaAZWiXQijPHIx7B",
+      "https://open.spotify.com/track/5HCyWlXZPP0y6Gqq8TgA20",
+      "https://open.spotify.com/track/6f3Slt0GbA2bPZlz0aIFXN"
+    ],
+    "videos": [
+      { "title": "Blue (Flute Version)", "url": "https://www.youtube.com/watch?v=DWcJFNfaw9c" },
+      { "title": "Husn - Anuv Jain", "url": "https://www.youtube.com/watch?v=gJLVTKhTnog" },
+      { "title": "Gul", "url": "https://www.youtube.com/watch?v=2OEL4P1Rz04" },
+      { "title": "Alag Aasman", "url": "https://www.youtube.com/watch?v=0Yp0l6Xw4N4" },
+      { "title": "Jo Tum Mere Ho", "url": "https://www.youtube.com/watch?v=J_ub7Etch2U" },
+      { "title": "Shinunoga E-Wa", "url": "https://www.youtube.com/watch?v=1ZYbU82GVz4" },
+      { "title": "Line Without a Hook", "url": "https://www.youtube.com/watch?v=8JW6qzPCkE8" },
+      { "title": "Samjho Na", "url": "https://www.youtube.com/watch?v=lFcSrYw-ARY" },
+      { "title": "Lo-fi Chill", "url": "https://www.youtube.com/watch?v=5qap5aO4i9A" },
+      { "title": "Raabta", "url": "https://www.youtube.com/watch?v=UfcAVejslrU" }
+    ],
+    "quotes": [
+      "Relax. Refresh. Recharge."
+    ]
+  },
+
+  "angry": {
+    "songs": [
+      "https://open.spotify.com/track/2takcwOaAZWiXQijPHIx7B",
+      "https://open.spotify.com/track/3ee8Jmje8o58CHK66QrVC2",
+      "https://open.spotify.com/track/6f3Slt0GbA2bPZlz0aIFXN",
+      "https://open.spotify.com/track/0VjIjW4GlUZAMYd2vXMi3b",
+      "https://open.spotify.com/track/5CtI0qwDJkDQGwXD1H1cLb",
+      "https://open.spotify.com/track/1HNkqx9Ahdgi1Ixy2xkKkL",
+      "https://open.spotify.com/track/7MXVkk9YMctZqd1Srtv4MB",
+      "https://open.spotify.com/track/6I9VzXrHxO9rA9A5euc8Ak",
+      "https://open.spotify.com/track/5HCyWlXZPP0y6Gqq8TgA20",
+      "https://open.spotify.com/track/3AJwUDP919kvQ9QcozQPxg"
+    ],
+    "videos": [
+      { "title": "I Wanna Be Your Slave", "url": "https://www.youtube.com/watch?v=yOb9Xaug35M" },
+      { "title": "Let The World Burn", "url": "https://www.youtube.com/watch?v=fLexgOxsZu0" },
+      { "title": "Believer", "url": "https://www.youtube.com/watch?v=7wtfhZwyrcc" },
+      { "title": "Enemy", "url": "https://www.youtube.com/watch?v=F5tSoaJ93ac" },
+      { "title": "Legends Never Die", "url": "https://www.youtube.com/watch?v=r6zIGXun57U" },
+      { "title": "Numb", "url": "https://www.youtube.com/watch?v=kXYiU_JCYtU" },
+      { "title": "DNA", "url": "https://www.youtube.com/watch?v=MBdVXkSdhwU" },
+      { "title": "Rap God", "url": "https://www.youtube.com/watch?v=XbGs_qK2PQA" },
+      { "title": "Industry Baby", "url": "https://www.youtube.com/watch?v=UTHLKHL_whs" },
+      { "title": "Power", "url": "https://www.youtube.com/watch?v=L53gjP-TtGE" }
+    ],
+    "quotes": [
+      "Breathe. Don't react."
+    ]
+  },
+
+  "alone": {
+    "songs": [
+      "https://open.spotify.com/track/7qEHsqek33rTcFNT9PFqLf",
+      "https://open.spotify.com/track/0tgVpDi06FyKpA1z0VMD4v",
+      "https://open.spotify.com/track/1rqqCSm0Qe4I9rUvWncaom",
+      "https://open.spotify.com/track/3B54sVLJ402zGa6Xm4YGNe",
+      "https://open.spotify.com/track/5QO79kh1waicV47BqGRL3g",
+      "https://open.spotify.com/track/6I9VzXrHxO9rA9A5euc8Ak",
+      "https://open.spotify.com/track/1HNkqx9Ahdgi1Ixy2xkKkL",
+      "https://open.spotify.com/track/4RVwu0g32PAqgUiJoXsdF8",
+      "https://open.spotify.com/track/3ee8Jmje8o58CHK66QrVC2",
+      "https://open.spotify.com/track/7MXVkk9YMctZqd1Srtv4MB"
+    ],
+    "videos": [
+      { "title": "Little Do You Know", "url": "https://www.youtube.com/watch?v=GPXkjtpGCFI" },
+      { "title": "I Wanna Be Yours", "url": "https://www.youtube.com/watch?v=nyuo9-OjNNg" },
+      { "title": "Daylight", "url": "https://www.youtube.com/watch?v=VPRjCeoBqrI" },
+      { "title": "Summertime Sadness", "url": "https://www.youtube.com/watch?v=TdrL3QxjyVw" },
+      { "title": "Fix You", "url": "https://www.youtube.com/watch?v=k4V3Mo61fJM" },
+      { "title": "Let Her Go", "url": "https://www.youtube.com/watch?v=RBumgq5yVrA" },
+      { "title": "Lovely", "url": "https://www.youtube.com/watch?v=V1Pl8CzNzCw" },
+      { "title": "The Night We Met", "url": "https://www.youtube.com/watch?v=KtlgYxa6BMU" },
+      { "title": "Before You Go", "url": "https://www.youtube.com/watch?v=Jtauh8GcxBY" },
+      { "title": "Talking to the Moon", "url": "https://www.youtube.com/watch?v=fXw0jcYbqdo" }
+    ],
+    "quotes": [
+      "You are enough, even alone."
+    ]
+  }
+}
